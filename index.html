@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A. B. M. Shahriar</title>
+<link rel="canonical" href="https://abmshahriar.github.io/Portfolio/">
+<meta property="og:title" content="A. B. M. Shahriar">
+<meta property="og:url" content="https://abmshahriar.github.io/Portfolio/">
+<meta property="og:image" content="https://abmshahriar.github.io/Portfolio/assets/abm.webp">
+<meta name="description" content="A. B. M. Shahriar, Assistant Engineer at Ananda Shipyard &amp; Slipways Ltd. Procurement, supply chain, projects and contact.">
+<meta name="theme-color" content="#ffffff" id="tint">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/abm.webp" as="image">
+<link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=20261223">
+<script>
+  // White is the default. A visitor's own choice is remembered.
+  document.documentElement.classList.add('js');
+  try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch {}
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&display=swap">
+<link rel="stylesheet" href="css/sea.css?v=20261224">
+</head>
+<body>
+<a class="skip" href="#deck">Skip to content</a>
+
+<div class="bar">
+  <nav class="tabs" aria-label="Sections">
+    <i class="thumb" aria-hidden="true"></i>
+    <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.7"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></svg><span>About</span></a>
+    <a href="#work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2.5"/><path d="M8.5 7.5V6A2 2 0 0 1 10.5 4h3a2 2 0 0 1 2 2v1.5M3.5 12.5h17"/></svg><span>Work</span></a>
+    <a href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Projects</span></a>
+    <a href="#education"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9.5 9-4.5 9 4.5-9 4.5zM7 11.7V16c0 1.3 2.2 2.5 5 2.5s5-1.2 5-2.5v-4.3M21 9.5V15"/></svg><span>Education</span></a>
+    <a href="#awards"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"/></svg><span>Awards</span></a>
+    <a href="#beyond"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.8a3 3 0 0 1 0 5.6M17.5 14a5 5 0 0 1 3 5"/></svg><span>Leadership</span></a>
+    <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7.5 7.5 6 7.5-6"/></svg><span>Contact</span></a>
+  </nav>
+  <button id="theme" type="button" hidden aria-label="Use dark mode">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <mask id="bite"><rect width="24" height="24" fill="#fff"/><circle class="bite" cx="25" cy="3" r="7" fill="#000"/></mask>
+      <circle class="sun" cx="12" cy="12" r="5" fill="currentColor" mask="url(#bite)"/>
+      <g class="rays" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g>
+    </svg>
+  </button>
+</div>
+
+<!-- Landing. The profile card sits between the two words, then moves to the left as you scroll. -->
+<header class="hero" id="hero">
+  <h1><span class="word">ABM</span> <span class="slot" id="slot" aria-hidden="true"></span> <span class="word">Shahriar</span></h1>
+  <div class="hero-foot">
+    <p class="lead">I coordinate the steps, people and paperwork that keep work moving.</p>
+    <a class="down" href="#more" aria-label="More about me"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    <ul class="facts">
+      <li>Assistant Engineer, Ananda Shipyard &amp; Slipways</li>
+      <li>BSc in Naval Architecture and Marine Engineering, MIST</li>
+      <li class="now"><time data-time></time>, <span data-date></span> <span class="soft">Dhaka, Bangladesh, GMT+6</span></li>
+    </ul>
+  </div>
+  <!-- Skills. They sit around the photo in this order, clockwise from the left. data-at holds the ids of the
+       jobs and projects a skill was used in, and skills that share one are joined by a line. -->
+  <ul class="skills" id="skills" aria-label="What I work with">
+<li><button type="button" data-at="rfl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-5 4 3 5-7"/></svg><span>Procurement</span></button></li>
+<li><button type="button" data-at="rfl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/></svg><span>Sourcing</span></button></li>
+<li><button type="button" data-at="rfl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v5H4zM14 14h6v5h-6zM10 7.5h7V14"/></svg><span>Negotiation</span></button></li>
+<li><button type="button" data-at="rfl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg><span>Commercial documentation</span></button></li>
+<li><button type="button" data-at="rfl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-5 4 3 5-7"/></svg><span>Import and LC</span></button></li>
+<li><button type="button" data-at="rfl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/></svg><span>Shipment clearance</span></button></li>
+<li><button type="button" data-at="rfl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v5H4zM14 14h6v5h-6zM10 7.5h7V14"/></svg><span>Delivery follow-up</span></button></li>
+<li><button type="button" data-at="rfl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg><span>Supplier coordination</span></button></li>
+<li><button type="button" data-at="ananda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-5 4 3 5-7"/></svg><span>Project coordination</span></button></li>
+<li><button type="button" data-at="ananda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/></svg><span>Stakeholders</span></button></li>
+<li><button type="button" data-at="udvash roots"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v5H4zM14 14h6v5h-6zM10 7.5h7V14"/></svg><span>Academic support</span></button></li>
+<li><button type="button" data-at="udvash roots"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg><span>Communication</span></button></li>
+<li><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-5 4 3 5-7"/></svg><span>Leadership</span></button></li>
+<li><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/></svg><span>Event management</span></button></li>
+<li><button type="button" data-at="ship"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg><span>MAXSURF</span></button></li>
+<li><button type="button" data-at="ship"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-5 4 3 5-7"/></svg><span>Rhinoceros</span></button></li>
+<li><button type="button" data-at="ship"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/></svg><span>Hull form</span></button></li>
+<li><button type="button" data-at="ship"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v5H4zM14 14h6v5h-6zM10 7.5h7V14"/></svg><span>Stability analysis</span></button></li>
+<li><button type="button" data-at="ship"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg><span>Structural analysis</span></button></li>
+<li><button type="button" data-at="ship"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-5 4 3 5-7"/></svg><span>3D modelling</span></button></li>
+<li><button type="button" data-at="thesis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/></svg><span>Machine learning</span></button></li>
+<li><button type="button" data-at="thesis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v5H4zM14 14h6v5h-6zM10 7.5h7V14"/></svg><span>Data analysis</span></button></li>
+</ul>
+</header>
+
+<main class="desk">
+
+  <!-- The card on the left. It has a front and a back, and turns over. -->
+  <div class="me" id="me">
+    <div class="tilt">
+      <div class="turner">
+        <div class="side front">
+          <span class="pane" aria-hidden="true"></span>
+          <!-- The photo is a cut-out with a clear background. The circle behind it is .disc -->
+          <div class="photo" id="photo">
+            <span class="disc" aria-hidden="true"></span>
+            <svg class="orbit" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" pathLength="100"/></svg>
+            <span class="cut"><img src="assets/abm.webp" width="528" height="528" alt="A. B. M. Shahriar" draggable="false"></span>
+          </div>
+          <div class="rest">
+            <p class="big">A. B. M. Shahriar</p>
+            <p class="soft">Assistant Engineer,<br>Ananda Shipyard &amp; Slipways Ltd.</p>
+            <p class="now"><time data-time></time>, <span data-date></span></p>
+            <p class="soft">Dhaka, Bangladesh, GMT+6</p>
+            <!-- For another city, change its name and its zone -->
+            <dl class="cities">
+              <div><dt>New York</dt><dd data-zone="America/New_York"></dd></div>
+              <div><dt>London</dt><dd data-zone="Europe/London"></dd></div>
+            </dl>
+            <div class="pair">
+              <a class="btn tint" href="assets/ABM_Shahriar_CV.pdf">CV</a>
+              <button class="btn dark-btn" type="button" data-turn hidden>Turn over</button>
+            </div>
+          </div>
+        </div>
+        <div class="side back" id="back">
+          <span class="pane" aria-hidden="true"></span>
+          <p class="big">A. B. M. Shahriar</p>
+          <!-- More social links go in this list, one <li> each -->
+          <ul class="rows"><li><a href="mailto:abm.shahriar464@gmail.com"><span>Email</span><em>abm.shahriar464@gmail.com</em></a></li><li><a href="tel:+8801305136249"><span>Phone</span><em>+8801305136249</em></a></li><li><a href="https://www.linkedin.com/in/abm-shahriar"><span>LinkedIn</span><em>abm-shahriar</em></a></li><li><a href="https://github.com/abmshahriar"><span>GitHub</span><em>abmshahriar</em></a></li></ul>
+<button class="btn dark-btn" type="button" data-turn>Turn back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="deck" tabindex="-1">
+
+    <section class="hand" id="about" aria-label="About">
+      <div class="card lit" id="more">
+        <p class="lead small" id="lit">I’m a naval architect working as an Assistant Engineer at Ananda Shipyard. Before this, I worked in procurement and supply chain at PRAN-RFL.</p>
+      </div>
+      <div class="card shift" id="shift">
+        <div class="shapes" id="shapes" aria-hidden="true"></div>
+        <div class="segment" id="stages" role="group" aria-label="What I worked with">
+          <span class="seg-thumb" aria-hidden="true"></span>
+          <button type="button" aria-pressed="true">Ships</button>
+          <button type="button" aria-pressed="false">Data</button>
+          <button type="button" aria-pressed="false">People</button>
+        </div>
+      </div>
+      <!-- How I work: three drawn stories (js/about.js). Each one is drawn here as it ends. -->
+      <div class="card wide head sub"><h3>How I work</h3></div>
+      <div class="card wide how">
+        <h3>Get to the root cause</h3>
+        <p class="soft">When something is delayed, I ask why until I know what is holding it up.</p>
+        <svg class="scene" id="trace" viewBox="22 2 494 262" aria-hidden="true">
+          <path class="edge" pathLength="1" d="M102 140C140 140 150 60 185 60"/><path class="edge" pathLength="1" d="M102 140H185"/><path class="edge" pathLength="1" d="M102 140C140 140 150 220 185 220"/><path class="edge" pathLength="1" d="M215 220C256 220 262 100 300 100"/><path class="edge" pathLength="1" d="M215 220C250 220 262 170 300 170"/><path class="edge" pathLength="1" d="M215 220C250 220 270 240 300 240"/><path class="edge" pathLength="1" d="M330 100C370 100 380 140 428 140"/>
+          <path class="path" pathLength="1" d="M428 140C380 140 370 100 330 100H300C262 100 256 220 215 220H185C150 220 140 140 102 140"/>
+          <g class="alarm"><rect class="box" x="30" y="104" width="72" height="72" rx="20"/><path class="amber-line" d="M66 123v20M66 156v.1"/></g>
+          <g class="maybe wrong"><circle class="box" cx="200" cy="60" r="16"/><path class="cross" pathLength="1" d="m195 55 10 10m0-10-10 10"/></g><g class="maybe wrong"><circle class="box" cx="200" cy="140" r="16"/><path class="cross" pathLength="1" d="m195 135 10 10m0-10-10 10"/></g><g class="maybe"><circle class="box" cx="200" cy="220" r="16"/><circle class="blue" cx="200" cy="220" r="8"/></g><g class="maybe"><circle class="box" cx="315" cy="100" r="16"/><circle class="blue" cx="315" cy="100" r="8"/></g><g class="maybe wrong"><circle class="box" cx="315" cy="170" r="16"/><path class="cross" pathLength="1" d="m310 165 10 10m0-10-10 10"/></g><g class="maybe wrong"><circle class="box" cx="315" cy="240" r="16"/><path class="cross" pathLength="1" d="m310 235 10 10m0-10-10 10"/></g>
+          <g class="why"><rect class="ink" x="104" y="6" width="78" height="34" rx="17"/><text x="143" y="29.5">Why?</text></g><g class="why"><rect class="ink" x="219" y="6" width="78" height="34" rx="17"/><text x="258" y="29.5">Why?</text></g><g class="why"><rect class="ink" x="339" y="6" width="78" height="34" rx="17"/><text x="378" y="29.5">Why?</text></g>
+          <circle class="blue cause" cx="456" cy="140" r="20"/>
+          <g class="glass"><circle cx="456" cy="140" r="38"/><path d="m484 168 22 22"/></g>
+        </svg>
+      </div>
+      <div class="card wide how">
+        <h3>Keep everyone on the same page</h3>
+        <p class="soft">I turn scattered updates into one plan the whole team agrees on.</p>
+        <svg class="scene" id="plan" viewBox="10 12 494 256" aria-hidden="true">
+          <g class="person"><circle class="box" cx="44" cy="62" r="27"/><circle class="blue" cx="44" cy="55" r="8"/><path class="blue" d="M29 77a15 12 0 0 1 30 0z"/></g><g class="person"><circle class="box" cx="44" cy="140" r="27"/><circle class="green" cx="44" cy="133" r="8"/><path class="green" d="M29 155a15 12 0 0 1 30 0z"/></g><g class="person"><circle class="box" cx="44" cy="218" r="27"/><circle class="amber" cx="44" cy="211" r="8"/><path class="amber" d="M29 233a15 12 0 0 1 30 0z"/></g>
+          <g class="nod"><circle class="green" cx="66" cy="80" r="10"/><path class="check" d="m61.5 80 3.2 3.4 5.8-6.6"/></g><g class="nod"><circle class="green" cx="66" cy="158" r="10"/><path class="check" d="m61.5 158 3.2 3.4 5.8-6.6"/></g><g class="nod"><circle class="green" cx="66" cy="236" r="10"/><path class="check" d="m61.5 236 3.2 3.4 5.8-6.6"/></g>
+          <rect class="box board" x="292" y="20" width="206" height="240" rx="24"/>
+          <path class="ink-line heading" pathLength="1" d="M340 52H426"/>
+          <rect class="blue chip" x="308" y="85" width="22" height="22" rx="7"/><path class="grey-line text" pathLength="1" d="M346 96H440"/><g class="agreed"><circle class="green" cx="474" cy="96" r="10"/><path class="check" d="m469.5 96 3.2 3.4 5.8-6.6"/></g><rect class="green chip" x="308" y="127" width="22" height="22" rx="7"/><path class="grey-line text" pathLength="1" d="M346 138H412"/><g class="agreed"><circle class="green" cx="474" cy="138" r="10"/><path class="check" d="m469.5 138 3.2 3.4 5.8-6.6"/></g><rect class="amber chip" x="308" y="169" width="22" height="22" rx="7"/><path class="grey-line text" pathLength="1" d="M346 180H448"/><g class="agreed"><circle class="green" cx="474" cy="180" r="10"/><path class="check" d="m469.5 180 3.2 3.4 5.8-6.6"/></g><rect class="blue chip" x="308" y="211" width="22" height="22" rx="7"/><path class="grey-line text" pathLength="1" d="M346 222H424"/><g class="agreed"><circle class="green" cx="474" cy="222" r="10"/><path class="check" d="m469.5 222 3.2 3.4 5.8-6.6"/></g>
+          <circle class="blue core" cx="318" cy="52" r="9"/>
+          <g class="note"><rect class="blue" x="295" y="75" width="48" height="42" rx="11"/><path class="scrawl" d="M304 89h30M304 99h22"/></g><g class="note"><rect class="green" x="295" y="117" width="48" height="42" rx="11"/><path class="scrawl" d="M304 131h30M304 141h22"/></g><g class="note"><rect class="amber" x="295" y="159" width="48" height="42" rx="11"/><path class="scrawl" d="M304 173h30M304 183h22"/></g><g class="note"><rect class="blue" x="295" y="201" width="48" height="42" rx="11"/><path class="scrawl" d="M304 215h30M304 225h22"/></g><g class="note"><rect class="amber" x="295" y="117" width="48" height="42" rx="11"/><path class="scrawl" d="M304 131h30M304 141h22"/></g><g class="note"><rect class="green" x="295" y="75" width="48" height="42" rx="11"/><path class="scrawl" d="M304 89h30M304 99h22"/></g>
+        </svg>
+      </div>
+      <div class="card wide how">
+        <h3>Put first things first</h3>
+        <p class="soft">I start with what will move the work forward most.</p>
+        <svg class="scene" id="order" viewBox="18 10 492 248" aria-hidden="true">
+          <rect class="berth" x="378" y="22" width="122" height="48" rx="15"/><rect class="berth" x="378" y="80" width="122" height="48" rx="15"/><rect class="berth" x="378" y="138" width="122" height="48" rx="15"/><rect class="berth" x="378" y="196" width="122" height="48" rx="15"/>
+          <g class="plate"><rect class="ink" x="196" y="128" width="136" height="9" rx="4.5"/><rect class="ink" x="257" y="134" width="14" height="22"/></g><rect class="box" x="206" y="152" width="116" height="96" rx="26"/><path class="dial" d="M228 222A36 36 0 0 1 300 222"/><path class="dial good" d="M282 190.8A36 36 0 0 1 300 222"/><g class="needle"><path d="M264 222V196"/><circle class="ink" cx="264" cy="222" r="6"/></g>
+          <g class="idea"><rect class="box" x="378" y="196" width="122" height="48" rx="15"/><path class="green-line" d="M394 213h28"/><path class="grey-line" d="M394 227h57"/><g class="place"><circle class="ink" cx="480" cy="220" r="14"/><text x="480" y="226.5">4</text></g></g>
+          <g class="idea"><rect class="box" x="378" y="22" width="122" height="48" rx="15"/><path class="green-line" d="M394 39h63"/><path class="grey-line" d="M394 53h20"/><g class="place"><circle class="blue" cx="480" cy="46" r="14"/><text x="480" y="52.5">1</text></g></g>
+          <g class="idea"><rect class="box" x="378" y="138" width="122" height="48" rx="15"/><path class="green-line" d="M394 155h22"/><path class="grey-line" d="M394 169h28"/><g class="place"><circle class="ink" cx="480" cy="162" r="14"/><text x="480" y="168.5">3</text></g></g>
+          <g class="idea"><rect class="box" x="378" y="80" width="122" height="48" rx="15"/><path class="green-line" d="M394 97h49"/><path class="grey-line" d="M394 111h30"/><g class="place"><circle class="ink" cx="480" cy="104" r="14"/><text x="480" y="110.5">2</text></g></g>
+          <rect class="chosen" pathLength="1" x="374" y="18" width="130" height="56" rx="19"/>
+        </svg>
+      </div>
+      
+      <a class="card wide onward" href="#work"><span><strong>Work</strong></span><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </section>
+
+    <section class="hand" id="work" aria-labelledby="work-h">
+      <div class="card wide head"><h2 id="work-h">Work</h2></div>
+      <div class="card wide career" id="career" style="--months: 7"><ol><li class="c4 now-job" style="--from: 6; --to: 7"><a href="#ananda"><span class="who"><strong>Assistant Engineer</strong><em>Ananda Shipyard &amp; Slipways</em></span><span class="track-line"><i><b>Now</b></i></span></a></li><li class="c2" style="--from: 0; --to: 6"><a href="#rfl"><span class="who"><strong>Management Trainee Officer</strong><em>PRAN-RFL Group</em></span><span class="track-line"><i><b>6 months</b></i></span></a></li></ol></div>
+<div class="stack">
+<article class="card" id="ananda"><header class="job c4"><span class="tile"><img src="assets/logos/ananda.webp" alt="Ananda Shipyard and Slipways logo"></span><div class="who"><h3>Assistant Engineer</h3><p><strong>Ananda Shipyard &amp; Slipways Ltd.</strong></p></div><p class="when"><strong>December 2026 to present</strong><span>Corporate office, Dhaka</span></p></header><div><p>I contribute to project activities and coordination at the corporate office.</p><ul class="pts"><li>Support project-related procurement and coordination.</li><li>Assist communication between internal departments and external stakeholders.</li><li>Handle project documentation, follow-ups and administrative processes.</li><li>Coordinate with teams so assigned work is carried out smoothly.</li></ul></div><ul class="chipline" aria-label="Used there"><li>Project procurement</li><li>Coordination</li><li>Documentation</li></ul></article>
+<div class="last"><article class="card" id="rfl"><header class="job c2"><span class="tile"><img src="assets/logos/rfl.webp" alt="RFL Group logo"></span><div class="who"><h3>Management Trainee Officer</h3><p><strong>PRAN-RFL Group</strong></p></div><p class="when"><strong>June to November 2026</strong><span>Supply Chain Management</span></p></header><div><p>Hands-on supply chain management across procurement, sourcing and import operations.</p><ul class="pts"><li>Procurement: RFQs, purchase requisitions and purchase orders.</li><li>Sourcing and coordination with local and international suppliers.</li><li>Negotiation with suppliers.</li><li>Commercial documentation: import papers, LC processes, shipping and customs.</li><li>Delivery: followed up shipments and clearance with logistics partners.</li><li>Worked with production, logistics and other teams to keep supply running.</li></ul></div><ul class="chipline" aria-label="Used there"><li>Procurement</li><li>Sourcing</li><li>Negotiation</li><li>Commercial documentation</li><li>Delivery</li></ul></article>
+<div class="card parttime"><h3 class="pt-h">Part-time jobs</h3><div class="pts2"><article class="pt" id="udvash"><header class="job c1"><span class="tile"><img src="assets/logos/udvash.webp" alt="Udvash logo"></span><div class="who"><h3>Academic support</h3><p><strong>Udvash Academic &amp; Admission Care</strong></p></div><p class="when"><strong>January 2023 to December 2024</strong><span>2 years</span></p></header><div><p>I answered students’ subject questions every day and kept the quality consistent when volume was high.</p></div></article><article class="pt" id="roots"><header class="job c3"><span class="tile"><img src="assets/logos/roots.webp" alt="Roots Edu logo"></span><div class="who"><h3>Academic support</h3><p><strong>Roots Edu</strong></p></div><p class="when"><strong>June to December 2022</strong><span>7 months</span></p></header><div><p>I handled individual student cases and helped with problem-solving sessions.</p></div></article></div></div>
+<a class="card onward" href="#projects"><span><strong>Projects</strong></span><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+      </div>
+    </section>
+
+    <section class="hand" id="projects" aria-labelledby="projects-h">
+      <div class="card wide head"><h2 id="projects-h">Projects</h2><p>Tap a card to open it</p></div>
+
+      <article class="card project feature" id="ship"><h3><button type="button">140 TEUs inland container ship</button></h3><p class="brief">Design and analysis, from hull form to 3D model.</p><div class="more"><p>I carried out the full design and structural analysis, covering hull form development, stability analysis and 3D modelling.</p><img src="assets/ship1.webp" alt="3D model of the container ship, view 1" style="width:100%;background:#fff;border-radius:16px;margin-top:12px" loading="lazy"><img src="assets/ship2.webp" alt="3D model of the container ship, view 2" style="width:100%;background:#fff;border-radius:16px;margin-top:12px" loading="lazy"><img src="assets/ship3.webp" alt="3D model of the container ship, view 3" style="width:100%;background:#fff;border-radius:16px;margin-top:12px" loading="lazy"></div></article>
+<article class="card project feature" id="thesis"><h3><button type="button">Damage mode classification with machine learning</button></h3><p class="brief">My undergraduate thesis.</p><div class="more"><p>I compared machine learning models for classifying damage modes in ceramic matrix composites from acoustic emission data.</p></div></article>
+<a class="card wide onward" href="#education"><span><strong>Education</strong> <span class="soft">Degree and schools</span></span><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </section>
+
+    <section class="hand" id="education" aria-labelledby="education-h">
+      <div class="card wide head"><h2 id="education-h">Education</h2><p>2018 to 2026</p></div>
+      <div class="card wide degree c1">
+        <div class="degree-top">
+          <span class="crest"><img src="assets/schools/mist.webp" width="220" height="200" alt="MIST logo" draggable="false"></span>
+          <div><p class="year">2022 to 2026</p><h3>Military Institute of Science and Technology</h3><p class="soft">BSc in Naval Architecture and Marine Engineering<br>CGPA 3.72 out of 4.00</p></div>
+          <svg class="cap" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46"/><g class="hat"><path d="M48 28 80 42 48 56 16 42z"/><path class="line" d="M30 50v13c0 4 8 8 18 8s18-4 18-8V50"/><path class="line tassel" d="M80 42v20"/></g></svg>
+        </div>
+        <div class="years">
+          <p class="year-text" id="year-text" aria-live="polite"><b></b><span></span></p>
+          <input class="slide" id="year" type="range" min="0" max="52" step="1" value="52" aria-label="Move through the four years">
+          <div class="year-marks" aria-hidden="true"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+        </div>
+      </div>
+      <article class="card wide school c2">
+        <span class="crest"><img src="assets/schools/cpscr.webp" width="318" height="318" alt="Cantonment Public School and College logo" draggable="false"></span>
+        <div><p class="year">2020</p><h3>Cantonment Public School and College, Rangpur</h3><p class="soft">Higher Secondary Certificate<br>Science group</p></div>
+        <svg class="gpa" viewBox="0 0 96 96" role="img" aria-label="GPA 5.00 out of 5.00"><circle cx="48" cy="48" r="42" pathLength="1"/><circle class="fill" cx="48" cy="48" r="42" pathLength="1"/><text x="48" y="56" text-anchor="middle">5.00</text></svg>
+      </article>
+      <article class="card wide school c3">
+        <span class="crest"><img src="assets/schools/kghs.webp" width="210" height="210" alt="Kurigram Government High School logo" draggable="false"></span>
+        <div><p class="year">2018</p><h3>Kurigram Government High School</h3><p class="soft">Secondary School Certificate<br>Science group</p></div>
+        <svg class="gpa" viewBox="0 0 96 96" role="img" aria-label="GPA 5.00 out of 5.00"><circle cx="48" cy="48" r="42" pathLength="1"/><circle class="fill" cx="48" cy="48" r="42" pathLength="1"/><text x="48" y="56" text-anchor="middle">5.00</text></svg>
+      </article>
+      <a class="card wide onward" href="#awards"><span><strong>Achievements</strong> <span class="soft">And certificates</span></span><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </section>
+
+    <section class="hand" id="awards" aria-labelledby="awards-h">
+      <div class="card wide head"><h2 id="awards-h">Achievements</h2><p>And certificates</p></div>
+<article class="card wide paperwork flip c2"><button class="shot" type="button" data-view="grad" aria-label="Open Graduation folder, medal and certificate"><img src="assets/certificate-grad-small.webp" alt="Graduation folder, medal and certificate" loading="lazy"></button><div><p class="year">2026</p><h3>Graduation from MIST</h3><p>BSc in Naval Architecture and Marine Engineering. Pictured with the graduation medal and a Dean’s List certificate.</p><p class="links"><button class="btn tint" type="button" data-view="grad">See the photo</button></p></div></article>
+<article class="card wide paperwork  c1"><button class="shot" type="button" data-view="namefest" aria-label="Open the NAME Fest 2026 certificate"><img src="assets/certificate-namefest-small.webp" alt="NAME Fest 2026 certificate of honor" loading="lazy"></button><div><p class="year">January 2026</p><h3>NAME Fest 2026</h3><p>Certificate of honor for serving as Director (Event Management) on the organizing committee, MIST.</p><p class="links"><button class="btn tint" type="button" data-view="namefest">See the certificate</button></p></div></article>
+<article class="card wide paperwork flip c2"><button class="shot" type="button" data-view="dean" aria-label="Open the certificate"><img src="assets/certificate-dean-small.webp" alt="MIST Dean’s List certificate" loading="lazy"></button><div><p class="year">2024</p><h3>MIST Dean’s List</h3><p>GPA 3.86 out of 4.00 for the 2021–22 session.</p><p class="links"><button class="btn tint" type="button" data-view="dean">See the certificate</button></p></div></article>
+<article class="card wide paperwork  c3"><button class="shot" type="button" data-view="readers" aria-label="Open Readers Club certificate of appreciation"><img src="assets/certificate-readers-small.webp" alt="Readers Club certificate of appreciation" loading="lazy"></button><div><p class="year">2025–26</p><h3>Certificate of appreciation</h3><p>From the Directorate of Students’ Welfare, MIST, for serving as General Secretary of the Readers Club.</p><p class="links"><button class="btn tint" type="button" data-view="readers">See the certificate</button></p></div></article>
+<article class="card wide paperwork flip c1"><button class="shot" type="button" data-view="ksy" aria-label="Open the certificate"><img src="assets/certificate-ksy-small.webp" alt="Industrial training certificate" loading="lazy"></button><div><p class="year">May 2025</p><h3>Industrial training</h3><p>At Khulna Shipyard Limited, completed with 93% marks.</p><p class="links"><button class="btn tint" type="button" data-view="ksy">See the certificate</button></p></div></article>
+<article class="card wide paperwork  c3"><button class="shot" type="button" data-view="maxsurf" aria-label="Open the certificate"><img src="assets/certificate-maxsurf-small.webp" alt="Ship design software certificate" loading="lazy"></button><div><p class="year">February 2024</p><h3>Ship design software</h3><p>MAXSURF and Rhinoceros course at MIST, graded A+.</p><p class="links"><button class="btn tint" type="button" data-view="maxsurf">See the certificate</button></p></div></article>
+<a class="card wide onward" href="#beyond"><span><strong>Leadership</strong> <span class="soft">and activities</span></span><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </section>
+
+    <section class="hand" id="beyond" aria-labelledby="beyond-h">
+      <div class="card wide head"><h2 id="beyond-h">Leadership</h2><p>Activities outside class and work</p></div>
+<div class="card award"><h3>NAME Fest 2026</h3><p>Director of event management. Raised BDT 4–5 lakh in sponsorship through corporate outreach and negotiation, and brought in senior industry guests.</p></div>
+<div class="card award"><h3>MIST Readers Club</h3><p>General Secretary, June 2025 to May 2026. Ran university-wide events, workshops and partnerships for a club of over 100 members.</p></div>
+<div class="card award"><h3>National Children Task Force</h3><p>Child researcher and Joint General Secretary, 2016 to 2017. Child rights advocacy with district officials, seminars and disaster response.</p></div>
+<button class="card tongue" id="tongue" type="button">
+        <span class="hello" aria-hidden="true"><b lang="bn">হ্যালো</b><b>Hello</b></span>
+        <span><strong>Bangla and English</strong> <span class="soft">Bangla is my first language, and I work in English.</span></span>
+      </button>
+      <a class="card wide onward" href="#contact"><span><strong>Contact</strong> <span class="soft">Write to me from here</span></span><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </section>
+
+    <section class="hand" id="contact" aria-labelledby="contact-h">
+      <div class="card wide head"><h2 id="contact-h">Contact</h2><p>Dhaka, Bangladesh</p></div>
+      <div class="card wide write">
+        <div class="mail">
+          <h3>Write to me</h3>
+          <p class="soft">Your message comes straight to my inbox, and I reply by email.</p>
+          <p class="address"><a class="go-link" href="mailto:abm.shahriar464@gmail.com">abm.shahriar464@gmail.com</a></p>
+          <button class="btn" type="button" id="copy" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="sheet" d="M9 9h10v11H9zM5 15V4h10"/><path class="tick" pathLength="1" d="m6 12.5 4.2 4.2L18.5 8"/></svg><span>Copy email</span></button>
+        </div>
+        <!-- Put your own web3forms.com access key in data-key -->
+        <form class="note-form" id="write" data-key="" novalidate>
+          <div class="field"><input id="w-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder=" "><label for="w-name">Your name</label></div>
+          <div class="field"><input id="w-email" name="email" type="email" autocomplete="email" maxlength="120" required placeholder=" "><label for="w-email">Your email</label></div>
+          <div class="field tall"><textarea id="w-message" name="message" rows="4" maxlength="3000" required placeholder=" "></textarea><label for="w-message">Message</label></div>
+          <p class="trap" aria-hidden="true"><label>Leave this empty <input name="company" type="text" tabindex="-1" autocomplete="off"></label></p>
+          <button class="btn dark-btn send" type="submit"><span>Send</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="plane" d="M4 12 20 4l-5 16-3.5-6.5z"/><path class="tick" pathLength="1" d="m5.5 12.5 4.3 4.3L18.8 7.8"/></svg></button>
+          <p class="said" id="said" role="status"></p>
+        </form>
+        <div class="sent" id="sent" hidden tabindex="-1">
+          <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="29" pathLength="1"/><path d="m20 33 8.5 8.5L45 24" pathLength="1"/></svg>
+          <h3 id="sent-to"></h3>
+          <p class="soft">I’ll reply to <span id="sent-at"></span>.</p>
+          <button class="btn" type="button" id="again">Write another</button>
+        </div>
+      </div>
+      <a class="card go" href="https://www.linkedin.com/in/abm-shahriar"><svg viewBox="0 0 120 56" aria-hidden="true"><path class="line" d="M12 28H98"/><circle class="a" cx="12" cy="28" r="12"/><circle class="b" cx="98" cy="28" r="12"/></svg><strong>LinkedIn</strong><span class="soft">linkedin.com/in/abm-shahriar</span></a>
+      <a class="card go squares" href="https://github.com/abmshahriar"><svg viewBox="0 0 120 56" aria-hidden="true"></svg><strong>GitHub</strong><span class="soft">github.com/abmshahriar</span></a>
+      <a class="card go paper" href="assets/ABM_Shahriar_CV.pdf"><svg viewBox="0 0 120 56" aria-hidden="true"><path pathLength="1" d="M3 8H58"/><path pathLength="1" d="M3 22H112"/><path pathLength="1" d="M3 35H98"/><path pathLength="1" d="M3 48H106"/></svg><strong>CV</strong><span class="soft">PDF</span></a>
+      <div class="card wide clock">
+        <div><strong><time data-time></time></strong><p><span data-date></span> <span class="soft">Dhaka, Bangladesh, GMT+6</span></p></div>
+        <div class="heaven" id="heaven" aria-hidden="true"><i class="sunny"></i><i class="moony"></i><i class="ground"></i></div>
+        <div class="years">
+          <p class="year-text" aria-live="polite"><b id="mine"></b> <span id="yours"></span></p>
+          <input class="slide" id="hour" type="range" min="0" max="47" step="1" value="24" aria-label="Your time of day">
+          <div class="year-marks" aria-hidden="true"><span>12 AM</span><span>6 AM</span><span>Noon</span><span>6 PM</span><span>12 AM</span></div>
+        </div>
+      </div>
+      <!-- More social links: copy the LinkedIn card above and change the address and the name -->
+    </section>
+
+  </div>
+</main>
+
+<!-- A certificate, opened large -->
+<dialog class="viewer" id="viewer" aria-label="Certificate">
+  <img alt="">
+  <button class="btn dark-btn" type="button">Close</button>
+</dialog>
+
+<script src="js/cards.js?v=20261223" defer></script>
+<script src="js/landing.js?v=20261223" defer></script>
+<script src="js/about.js?v=20261223" defer></script>
+<script src="js/demos.js?v=20261223" defer></script>
+<script src="js/sea.js?v=20261224" defer></script>
+</body>
+</html>

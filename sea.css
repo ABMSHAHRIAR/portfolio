@@ -1,0 +1,62 @@
+/* Maritime theme: change colours here */
+:root{--page:#e9f1f4;--card:#fff;--raised:#fff;--ink:#0a2540;--soft:#47607a;--menu:#0a2540;--thumb:#17455c;--blank:#135560;--c1:#135560;--c2:#1b3a63;--c3:#4a5a6a;--c4:#3b3f5c;--green:#135560;--r:12px;--hull:#0a2540}
+:root.dark{--page:#061424;--card:#0e223a;--raised:#173252;--ink:#eef6fa;--soft:#a3bbcd;--menu:#173252;--blank:#1a6b7c;--c1:#4cc3cf;--c2:#86b8f5;--c3:#e8b45c;--c4:#a9b8e0;--green:#4cc3cf;--hull:#02080f}
+body{background:var(--page) linear-gradient(rgb(29 95 168/.07) 1px,transparent 1px) 0 0/32px 32px;background-image:linear-gradient(rgb(29 95 168/.07) 1px,transparent 1px),linear-gradient(90deg,rgb(29 95 168/.07) 1px,transparent 1px);background-size:32px 32px}
+h1,h2,.big{font-family:"Big Shoulders Display","DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+h1,h2{font-weight:900}.big{font-size:2rem;line-height:1}
+h2::after{content:"";display:block;width:92px;height:10px;margin-top:6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='23' height='10'%3E%3Cpath d='M0 5q5.75-6 11.5 0t11.5 0' fill='none' stroke='%2317455c' stroke-width='3'/%3E%3C/svg%3E")}
+.card{border-top:3px solid color-mix(in srgb,var(--c1) 55%,transparent);box-shadow:0 16px 30px -26px rgb(10 37 64/.5)}
+.tabs a{color:#bcd0e0}.tabs a:hover,.tabs a[aria-current]{color:#fff}
+.btn.dark-btn,.btn.tint{border-radius:6px}.btn.tint{background:#17455c;color:#fff}
+/* porthole photo with brass ring */
+.photo{box-shadow:0 0 0 7px #c69a45,0 0 0 10px #7d5c1f,0 18px 40px 6px rgb(10 37 64/.25)}
+.photo::after{content:"";position:absolute;inset:-7px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,#fff0c4 40%,#7d5c1f 60%,transparent 70%);-webkit-mask:none;background:
+radial-gradient(circle 4px at 50% 4px,#6b4e19 70%,transparent),radial-gradient(circle 4px at 50% calc(100% - 4px),#6b4e19 70%,transparent),radial-gradient(circle 4px at 4px 50%,#6b4e19 70%,transparent),radial-gradient(circle 4px at calc(100% - 4px) 50%,#6b4e19 70%,transparent)}
+.orbit{display:none}
+/* skills as shipping containers */
+.skills button{height:calc(var(--node,44px)*.7);border-radius:3px;background:repeating-linear-gradient(90deg,rgb(255 255 255/.18) 0 3px,transparent 3px 8px),var(--box,#135560);box-shadow:inset 0 0 0 2px rgb(0 0 0/.18)}
+.skills li:nth-child(3n+2) button{--box:#3b3f5c}.skills li:nth-child(3n) button{--box:#1b3a63}
+.skills svg{stroke:#fff}.skills button::before{border-radius:3px}
+/* harbour */
+.sea{position:fixed;left:0;right:0;bottom:0;height:120px;pointer-events:none;z-index:0;transition:opacity .5s}
+.sea img{position:absolute;bottom:34px;width:clamp(180px,24vw,340px);left:calc(var(--sail,.04)*(100% - clamp(180px,24vw,340px)));transition:left 1s cubic-bezier(.2,.8,.2,1);animation:bob 5s ease-in-out infinite}
+.sea svg{position:absolute;left:0;bottom:0;width:200%;height:58px;animation:roll 14s linear infinite}
+.sea svg+svg{height:46px;animation-duration:9s;opacity:.85}
+@keyframes roll{to{transform:translateX(-50%)}}@keyframes bob{50%{transform:translateY(5px) rotate(.5deg)}}
+.hero-foot{margin-bottom:70px}.desk{position:relative;z-index:1}
+@media(max-width:900px){.sea{height:70px;opacity:.5}.sea img{display:none}.hero-foot{margin-bottom:0}}
+@media(prefers-reduced-motion:reduce){.sea *{animation:none!important;transition:none!important}}
+#theme{color:#fff}
+.sea img{width:clamp(160px,15vw,220px);left:calc(var(--sail,.04)*(100% - clamp(160px,15vw,220px)))}
+.hero-foot{margin-bottom:92px}
+@media(max-width:900px){.hero-foot{margin-bottom:0}h1{font-size:min(17.5vw,17svh)!important}}
+.sky{display:none}
+/* phone: portrait porthole between the two names */
+@media(max-width:860px){.slot{border-radius:50%;background:#135560 url(../assets/abm.webp) center/cover;box-shadow:0 0 0 6px #c69a45,0 0 0 9px #7d5c1f}}
+/* the harbour belongs to the landing page only */
+.sea.away{opacity:0!important}
+/* draught marks: scroll depth, read like the marks on a hull */
+.draught{position:fixed;right:6px;top:30svh;height:40svh;width:34px;z-index:2;pointer-events:none;font:900 .75rem/1 "Big Shoulders Display","DM Sans",sans-serif;color:var(--ink)}
+.draught i{position:absolute;right:0;width:100%;border-bottom:2px solid;text-align:right;font-style:normal;opacity:.45}
+.draught b{position:absolute;right:0;width:40px;height:3px;background:#17455c;top:calc(var(--d,0)*100%);transition:top .15s}
+@media(max-width:1100px){.draught{display:none}}
+
+/* plain photo frame */
+.photo{box-shadow:0 0 0 5px var(--card),0 0 0 7px var(--c1),0 18px 40px 2px rgb(10 37 64/.2)}
+.photo::after{display:none}
+@media(max-width:860px){.slot{box-shadow:0 0 0 4px var(--card),0 0 0 6px var(--c1)}}
+/* round icons and logos */
+.skills button{height:var(--node,44px);border-radius:50%}.skills button::before{border-radius:50%}
+.tile,.stack .tile,.crest{border-radius:50%}
+.tile img{box-sizing:border-box;padding:9px}
+#rfl .tile{background:#000}#rfl .tile img{padding:0}
+/* work */
+.parttime .pt-h{margin:0 0 14px}
+.pt{margin-top:18px;padding-top:18px;border-top:1px solid var(--hair);font-size:.92rem}
+/* contact borders */
+#contact .write,#contact .field input,#contact .field textarea,#contact .btn{border:2px solid #000}
+:root.dark #contact .write,:root.dark #contact .field input,:root.dark #contact .field textarea,:root.dark #contact .btn{border-color:var(--ink)}
+.pts2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.pts2 .pt{margin:0;padding:14px;border:1px solid var(--hair);border-radius:var(--r);font-size:.85rem}
+.pts2 .job{display:flex;flex-wrap:wrap;gap:8px 12px}.pts2 h3{font-size:1rem}.pts2 .when{text-align:left;width:100%}
+.pts2{align-items:start;align-content:start}.pts2 .pt{min-height:0!important;height:auto!important}.stack .parttime{min-height:0!important}
